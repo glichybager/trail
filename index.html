@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Find your next walk with the Trail Guide.">
+    <title>Trail Guide</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Trail Guide home">
+        <span class="brand-mark" aria-hidden="true">T</span>
+        Trail Guide
+      </a>
+      <span class="header-note">A little fresh air goes a long way.</span>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">YOUR NEXT OUTING STARTS HERE</p>
+        <h1 id="page-title">Find a trail<br>worth wandering.</h1>
+        <p class="intro-copy">A hand-picked collection of trails for every kind of day.</p>
+      </section>
+
+      <section class="finder" aria-label="Find a trail">
+        <label class="search-label" for="trail-search">Search trails</label>
+        <div class="search-row">
+          <input id="trail-search" type="search" placeholder="Try a name, region, or difficulty" autocomplete="off">
+          <span id="trail-count" class="trail-count" aria-live="polite"></span>
+        </div>
+      </section>
+
+      <section id="trail-list" class="trail-list" aria-label="Trails"></section>
+      <p id="empty-state" class="empty-state" hidden>No trails match that search. Try another word.</p>
+    </main>
+
+    <footer class="site-footer">
+      <span>Take only memories. Leave only footprints.</span>
+      <span>Trail Guide</span>
+    </footer>
+  </body>
+</html>
