@@ -7,3 +7,4 @@ region, and difficulty.
 
 Open `index.html` in a browser. The app uses plain HTML, CSS, and JavaScript;
 no build step or dependencies are required.
+# trail
